@@ -2,6 +2,8 @@
 
 A Spicetify extension that puts Spotify's audio output picker in the player bar. Switch between your speakers, headphones and monitor in two clicks, without opening Settings.
 
+⭐ If you like Output Switcher, a star on GitHub helps a lot: it's how other people find it.
+
 ![Output Switcher](https://raw.githubusercontent.com/SrPictus/output-switcher/main/preview.png)
 
 ## How it works
